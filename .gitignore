@@ -1,0 +1,5 @@
+tools/Printrun/
+tools/*.zip
+__pycache__/
+*.pyc
+STOP
