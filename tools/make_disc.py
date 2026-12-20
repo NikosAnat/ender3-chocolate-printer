@@ -2,13 +2,14 @@
 
 E is written NEGATIVE (plunger down) and relative (M83), so this file is sent
 as-is (Pronterface / SD card); it does NOT go through InvertExtrusion.
-Usage: python make_disc.py [diameter_mm] [out.gcode] [z_extra_mm] [flow_mult] [prime_mm] [speed_mm_s] [flow_end]
+Usage: python make_disc.py [diameter_mm] [out.gcode] [z_extra_mm] [flow_mult] [prime_mm] [speed_mm_s] [flow_end] [cx] [cy]
 """
 import math, sys
 
 D = float(sys.argv[1]) if len(sys.argv) > 1 else 40.0
 OUT = sys.argv[2] if len(sys.argv) > 2 else f"disc_{int(D)}mm.gcode"
-CX, CY = 110.0, 105.0           # bed centre (usable Y 0..211)
+CX = float(sys.argv[8]) if len(sys.argv) > 8 else 110.0  # disc centre, default bed centre
+CY = float(sys.argv[9]) if len(sys.argv) > 9 else 105.0  # (usable Y 0..211)
 Z_EXTRA = float(sys.argv[3]) if len(sys.argv) > 3 else 0.0  # raise needle if it scrapes
 LAYER = 0.5                      # first-layer height (manual: frame 0.5)
 Z_PRINT = LAYER + Z_EXTRA
