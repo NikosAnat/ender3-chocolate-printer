@@ -196,4 +196,8 @@ The full, dated build log is in Greek in [`PLAN.md`](PLAN.md). The original brie
 - [burhop/cura-luckybot](https://github.com/burhop/cura-luckybot) and [Hackaday.io project 187144](https://hackaday.io/project/187144): Cura profiles for a LuckyBot on an Ender-3 Pro, and the source of the E-steps value.
 - LuckyBot / Wiiboox user manual V1.3: wiring, temperatures and slicing values.
 
+## License
+
+[MIT](LICENSE): free to use, modify and share, including commercially, as long as the copyright notice is kept.
+
 *Keywords: chocolate 3D printer, food 3D printing, paste extruder, syringe extruder, Ender 3 V2 Neo food printer, LuckyBot, Wiiboox, CR Touch mount, Marlin cold extrusion.*
